@@ -1,4 +1,28 @@
-                    GNU AFFERO GENERAL PUBLIC LICENSE
+Original code and documentation in this repository authored by Adrian
+Virrueta are licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND
+4.0):
+
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+This license does not apply to third-party games, game files in Assets/Games/,
+third-party artwork, images, fonts, libraries, or other materials owned by
+others. Those materials remain subject to their respective licenses and
+permissions.
+
+---
+
+## Third-Party Component: GUST (GNU AGPLv3)
+
+This repository includes code from [nautilus-os/GUST](https://github.com/nautilus-os/GUST) by Nautilus Labs, which is licensed under the GNU Affero General Public License v3.0.
+
+The CC BY-NC-ND 4.0 license stated above applies only to original code and documentation authored by Adrian Virrueta for this website project. It does **not** apply to the GUST component(s), which remain governed solely by the GNU AGPLv3 below.
+
+If you modify any GUST source files and run the modified version on a network server that users interact with remotely, you must make the Corresponding Source of your modified version available to those users under AGPLv3 (§13).
+
+---
+
+GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
